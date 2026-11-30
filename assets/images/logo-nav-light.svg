@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 116" width="320" height="116" role="img" aria-label="NetConnect Technology Group">
+  <!-- NET condensed italic geometric wordmark -->
+  <g transform="translate(52, 54) skewX(-10) scale(0.84, 1.12)" fill="#FFFFFF" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="400" font-size="52" letter-spacing="14">
+    <text x="0" y="0">NET</text>
+  </g>
+  <!-- Crimson orbital ellipse matching official brand geometry -->
+  <ellipse cx="131" cy="70" rx="112" ry="26" transform="rotate(-17 131 70)" fill="none" stroke="#E82130" stroke-width="3.2"/>
+  <!-- Widely tracked CONNECT letters -->
+  <g fill="#FFFFFF" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="18.5">
+    <text x="14" y="75" text-anchor="middle">C</text>
+    <text x="115" y="75" text-anchor="middle">N</text>
+    <text x="166" y="75" text-anchor="middle">N</text>
+    <text x="215" y="75" text-anchor="middle">E</text>
+    <text x="263" y="75" text-anchor="middle">C</text>
+    <text x="307" y="75" text-anchor="middle">T</text>
+  </g>
+  <!-- Signature crimson O target node -->
+  <circle cx="64" cy="68" r="8.2" fill="#E82130"/>
+  <circle cx="64" cy="68" r="3.4" fill="#FFFFFF"/>
+  <circle cx="64" cy="68" r="1.4" fill="#0E121A"/>
+</svg>

@@ -1,49 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-<url>
-  <loc>https://www.netconnecttech.com/</loc>
-  <lastmod>2018-07-01T18:29:28+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://www.netconnecttech.com/resources/aboutus</loc>
-  <lastmod>2018-07-01T18:29:54+00:00</lastmod>
-  <priority>0.70</priority>
-</url>
-<url>
-  <loc>https://www.netconnecttech.com/resources/structuredCabling</loc>
-  <lastmod>2018-07-01T18:29:55+00:00</lastmod>
-  <priority>0.70</priority>
-</url>
-<url>
-  <loc>https://www.netconnecttech.com/resources/networkArchitecture</loc>
-  <lastmod>2018-07-01T18:29:55+00:00</lastmod>
-  <priority>0.70</priority>
-</url>
-<url>
-  <loc>https://www.netconnecttech.com/resources/projectManagement</loc>
-  <lastmod>2018-07-01T18:29:55+00:00</lastmod>
-  <priority>0.70</priority>
-</url>
-<url>
-  <loc>https://www.netconnecttech.com/resources/implementation</loc>
-  <lastmod>2018-07-01T18:29:55+00:00</lastmod>
-  <priority>0.70</priority>
-</url>
-<url>
-  <loc>https://www.netconnecttech.com/resources/markets</loc>
-  <lastmod>2018-07-01T18:29:55+00:00</lastmod>
-  <priority>0.70</priority>
-</url>
-<url>
-  <loc>https://www.netconnecttech.com/resources/contact</loc>
-  <lastmod>2018-07-01T18:29:54+00:00</lastmod>
-  <priority>0.70</priority>
-</url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.netconnecttech.com/</loc>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://www.netconnecttech.com/about.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.netconnecttech.com/structured-cabling.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.netconnecttech.com/network-architecture.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.netconnecttech.com/project-management.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.netconnecttech.com/implementation.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.netconnecttech.com/markets.html</loc>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.netconnecttech.com/contact.html</loc>
+    <priority>0.80</priority>
+  </url>
 </urlset>

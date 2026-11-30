@@ -1,0 +1,22 @@
+# Apache production configuration for www.netconnecttech.com
+RewriteEngine On
+
+# Preserve legacy /resources/* URLs with 301 permanent redirects
+RewriteRule ^resources/aboutus(\.html)?$ /about.html [R=301,L,NC]
+RewriteRule ^resources/structuredCabling(\.html)?$ /structured-cabling.html [R=301,L,NC]
+RewriteRule ^resources/networkArchitecture(\.html)?$ /network-architecture.html [R=301,L,NC]
+RewriteRule ^resources/projectManagement(\.html)?$ /project-management.html [R=301,L,NC]
+RewriteRule ^resources/implementation(\.html)?$ /implementation.html [R=301,L,NC]
+RewriteRule ^resources/markets(\.html)?$ /markets.html [R=301,L,NC]
+RewriteRule ^resources/contact(\.html)?$ /contact.html [R=301,L,NC]
+RewriteRule ^index$ / [R=301,L,NC]
+
+# Basic caching for static assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+</IfModule>
